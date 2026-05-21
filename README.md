@@ -1,6 +1,10 @@
 # IMDb Sentiment Project
-
 Console-based sentiment classification over the IMDb review dataset with multiple text representations.
+
+This README is a technical report detailing the classification system for the IMDb Large Movie Review
+Dataset. This system is console-based. The project's main goal is to compare multiple input
+representations. The idea is not to train a single classifier, and for this reason, it was planned to have
+six representations, implemented in sparse, dense, and hybrid layers.
 
 ## Submission Notes
 
