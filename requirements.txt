@@ -1,0 +1,3 @@
+-e .
+gensim; python_version < "3.14"
+sentence-transformers

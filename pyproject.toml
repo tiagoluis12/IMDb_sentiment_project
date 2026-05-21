@@ -1,0 +1,37 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "imdb-sentiment-project"
+version = "0.1.0"
+description = "Console-based IMDb sentiment classification project."
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "numpy",
+    "scikit-learn",
+    "scipy",
+    "tabulate",
+]
+
+[project.optional-dependencies]
+word2vec = [
+    "gensim; python_version < '3.14'",
+]
+sbert = [
+    "sentence-transformers",
+]
+all = [
+    "gensim; python_version < '3.14'",
+    "sentence-transformers",
+]
+
+[project.scripts]
+imdb-sentiment = "main:main"
+
+[tool.setuptools]
+py-modules = ["main"]
+
+[tool.setuptools.packages.find]
+include = ["config*", "data*", "evaluation*", "preprocessing*", "representations*", "ui*"]
